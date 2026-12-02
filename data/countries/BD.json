@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "BD",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2026-12-02T02:16:17Z",
   "sources": [
     {
-      "id": "bd-wikidata-q116763154",
-      "name": "Wikidata: Mohammad Shahabuddin",
-      "url": "https://www.wikidata.org/wiki/Q116763154",
+      "id": "bd-wikidata-q6874839",
+      "name": "Wikidata: Mirza Fakhrul Islam Alamgir",
+      "url": "https://www.wikidata.org/wiki/Q6874839",
       "sourceType": "wikidata",
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2026-12-02T02:16:17Z",
       "archivedUrl": null,
-      "notes": "P35 on Bangladesh (Q902), rank ontology#preferred, start 2023-04-24"
+      "notes": "P35 on Bangladesh (Q902), rank ontology#normal, start 2026-08-21"
     },
     {
       "id": "bd-wikidata-q7686199",
@@ -23,7 +23,7 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2026-12-02T02:16:17Z",
       "archivedUrl": null,
       "notes": "P6 on Bangladesh (Q902), rank ontology#preferred, start 2026-02-17"
     }
@@ -40,26 +40,26 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": "2023-04-24",
+        "termStart": "2026-08-21",
         "termEnd": null
       },
       "person": {
-        "name": "Mohammad Shahabuddin",
+        "name": "Mirza Fakhrul Islam Alamgir",
         "localName": null,
         "languageCodes": []
       },
       "contacts": [],
       "sourceIds": [
-        "bd-wikidata-q116763154"
+        "bd-wikidata-q6874839"
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2026-12-02T02:16:17Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
         "evidenceSourceIds": [
-          "bd-wikidata-q116763154"
+          "bd-wikidata-q6874839"
         ],
         "reviewBy": null,
         "notes": "From Wikidata. Needs an official government or parliament page and a second-person check before it can be verified."
@@ -90,7 +90,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2026-12-02T02:16:17Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,

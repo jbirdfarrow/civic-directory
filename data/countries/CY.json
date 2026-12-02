@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "CY",
-  "generatedAt": "2026-11-01T13:16:57Z",
+  "generatedAt": "2026-12-02T02:16:17Z",
   "sources": [
     {
       "id": "cy-wikidata-q48905549",
@@ -11,9 +11,9 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-11-01T13:16:57Z",
+      "retrievedAt": "2026-12-02T02:16:17Z",
       "archivedUrl": null,
-      "notes": "P35 on Cyprus (Q229), rank ontology#normal, start 2023-02-12"
+      "notes": "P35 on Cyprus (Q229), rank ontology#normal, start 2023-02-28"
     }
   ],
   "officeholders": [
@@ -28,7 +28,7 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": "2023-02-12",
+        "termStart": "2023-02-28",
         "termEnd": null
       },
       "person": {
@@ -42,7 +42,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-11-01T13:16:57Z",
+        "checkedAt": "2026-12-02T02:16:17Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,

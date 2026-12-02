@@ -1,6 +1,6 @@
 # Wikidata check
 
-Run: 2026-11-01T13:16:57Z. Wikidata rows: 510. Countries with Wikidata data: 235. Files written: 10. Unchanged: 220.
+Run: 2026-12-02T02:16:17Z. Wikidata rows: 510. Countries with Wikidata data: 235. Files written: 6. Unchanged: 224.
 
 ## Where Wikidata disagrees with an officially sourced record
 

@@ -1782,13 +1782,13 @@
       "nextReviewBy": null
     },
     "RS": {
-      "records": 2,
+      "records": 1,
       "verified": 0,
-      "unverified": 2,
+      "unverified": 1,
       "stale": 0,
       "disputed": 0,
       "officialEvidence": 0,
-      "wikidataOnly": 2,
+      "wikidataOnly": 1,
       "nextReviewBy": null
     },
     "RU": {

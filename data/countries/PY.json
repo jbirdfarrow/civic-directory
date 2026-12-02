@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "PY",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2026-12-02T02:16:17Z",
   "sources": [
     {
-      "id": "py-wikidata-q22695687",
-      "name": "Wikidata: Santiago Peña Palacios",
-      "url": "https://www.wikidata.org/wiki/Q22695687",
+      "id": "py-wikidata-q51885479",
+      "name": "Wikidata: Pedro Alliana",
+      "url": "https://www.wikidata.org/wiki/Q51885479",
       "sourceType": "wikidata",
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2026-12-02T02:16:17Z",
       "archivedUrl": null,
-      "notes": "P35 on Paraguay (Q733), rank ontology#normal, start 2023-04-30"
+      "notes": "P35 on Paraguay (Q733), rank ontology#preferred, start 2026-11-07"
     }
   ],
   "officeholders": [
@@ -28,26 +28,26 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": "2023-04-30",
+        "termStart": "2026-11-07",
         "termEnd": null
       },
       "person": {
-        "name": "Santiago Peña Palacios",
+        "name": "Pedro Alliana",
         "localName": null,
         "languageCodes": []
       },
       "contacts": [],
       "sourceIds": [
-        "py-wikidata-q22695687"
+        "py-wikidata-q51885479"
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2026-12-02T02:16:17Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
         "evidenceSourceIds": [
-          "py-wikidata-q22695687"
+          "py-wikidata-q51885479"
         ],
         "reviewBy": null,
         "notes": "From Wikidata. Needs an official government or parliament page and a second-person check before it can be verified."
