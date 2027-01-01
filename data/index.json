@@ -462,13 +462,13 @@
       "nextReviewBy": null
     },
     "CU": {
-      "records": 2,
+      "records": 1,
       "verified": 0,
-      "unverified": 2,
+      "unverified": 1,
       "stale": 0,
       "disputed": 0,
       "officialEvidence": 0,
-      "wikidataOnly": 2,
+      "wikidataOnly": 1,
       "nextReviewBy": null
     },
     "CV": {
@@ -702,13 +702,13 @@
       "nextReviewBy": null
     },
     "GB": {
-      "records": 2,
+      "records": 1,
       "verified": 0,
-      "unverified": 2,
+      "unverified": 1,
       "stale": 0,
       "disputed": 0,
       "officialEvidence": 0,
-      "wikidataOnly": 2,
+      "wikidataOnly": 1,
       "nextReviewBy": null
     },
     "GD": {
@@ -922,13 +922,13 @@
       "nextReviewBy": null
     },
     "HU": {
-      "records": 2,
+      "records": 1,
       "verified": 0,
-      "unverified": 2,
+      "unverified": 1,
       "stale": 0,
       "disputed": 0,
       "officialEvidence": 0,
-      "wikidataOnly": 2,
+      "wikidataOnly": 1,
       "nextReviewBy": null
     },
     "ID": {
@@ -1012,13 +1012,13 @@
       "nextReviewBy": null
     },
     "IT": {
-      "records": 2,
+      "records": 1,
       "verified": 0,
-      "unverified": 2,
+      "unverified": 1,
       "stale": 0,
       "disputed": 0,
       "officialEvidence": 0,
-      "wikidataOnly": 2,
+      "wikidataOnly": 1,
       "nextReviewBy": null
     },
     "JE": {
@@ -1319,6 +1319,16 @@
       "disputed": 0,
       "officialEvidence": 0,
       "wikidataOnly": 2,
+      "nextReviewBy": null
+    },
+    "MF": {
+      "records": 1,
+      "verified": 0,
+      "unverified": 1,
+      "stale": 0,
+      "disputed": 0,
+      "officialEvidence": 0,
+      "wikidataOnly": 1,
       "nextReviewBy": null
     },
     "MG": {

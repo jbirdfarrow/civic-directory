@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "JE",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2027-01-01T14:54:05Z",
   "sources": [
     {
       "id": "je-wikidata-q43274",
@@ -11,21 +11,21 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
       "notes": "P35 on Jersey (Q785), rank ontology#normal, start 2022-09-08"
     },
     {
-      "id": "je-wikidata-q16196549",
-      "name": "Wikidata: John Le Fondré",
-      "url": "https://www.wikidata.org/wiki/Q16196549",
+      "id": "je-wikidata-q12057510",
+      "name": "Wikidata: Lyndon Farnham",
+      "url": "https://www.wikidata.org/wiki/Q12057510",
       "sourceType": "wikidata",
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
-      "notes": "P6 on Jersey (Q785), rank ontology#normal"
+      "notes": "P6 on Jersey (Q785), rank ontology#preferred, start 2024-01-30"
     }
   ],
   "officeholders": [
@@ -54,7 +54,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
@@ -76,26 +76,26 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": null,
+        "termStart": "2024-01-30",
         "termEnd": null
       },
       "person": {
-        "name": "John Le Fondré",
+        "name": "Lyndon Farnham",
         "localName": null,
         "languageCodes": []
       },
       "contacts": [],
       "sourceIds": [
-        "je-wikidata-q16196549"
+        "je-wikidata-q12057510"
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
         "evidenceSourceIds": [
-          "je-wikidata-q16196549"
+          "je-wikidata-q12057510"
         ],
         "reviewBy": null,
         "notes": "From Wikidata. Needs an official government or parliament page and a second-person check before it can be verified."

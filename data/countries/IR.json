@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "IR",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2027-01-01T14:54:05Z",
   "sources": [
     {
       "id": "ir-wikidata-q2919350",
@@ -11,7 +11,7 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
       "notes": "P35 on Iran (Q794), rank ontology#preferred, start 2026-03-08"
     },
@@ -23,7 +23,7 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
       "notes": "P6 on Iran (Q794), rank ontology#preferred, start 2024-07-28"
     }
@@ -35,8 +35,8 @@
       "subdivisionCode": null,
       "administrativeArea": null,
       "office": {
-        "id": "Q838380",
-        "title": "President of Iran",
+        "id": "Q332486",
+        "title": "Supreme Leader of Iran",
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
@@ -54,7 +54,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
@@ -90,7 +90,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,

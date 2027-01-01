@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "TC",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2027-01-01T14:54:05Z",
   "sources": [
     {
       "id": "tc-wikidata-q43274",
@@ -11,7 +11,7 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
       "notes": "P35 on Turks and Caicos Islands (Q18221), rank ontology#normal"
     },
@@ -23,9 +23,9 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
-      "notes": "P6 on Turks and Caicos Islands (Q18221), rank ontology#preferred"
+      "notes": "P6 on Turks and Caicos Islands (Q18221), rank ontology#preferred, start 2021-02-20"
     }
   ],
   "officeholders": [
@@ -54,7 +54,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
@@ -76,7 +76,7 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": null,
+        "termStart": "2021-02-20",
         "termEnd": null
       },
       "person": {
@@ -90,7 +90,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,

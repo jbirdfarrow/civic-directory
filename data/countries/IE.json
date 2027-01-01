@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "IE",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2027-01-01T14:54:05Z",
   "sources": [
     {
       "id": "ie-wikidata-q5052598",
@@ -11,9 +11,9 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
-      "notes": "P35 on Ireland (Q27), rank ontology#normal, start 2025-11-11"
+      "notes": "P35 on Republic of Ireland (Q27), rank ontology#normal, start 2025-11-11"
     },
     {
       "id": "ie-wikidata-q920403",
@@ -23,9 +23,9 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
-      "notes": "P6 on Ireland (Q27), rank ontology#preferred, start 2025-01-23"
+      "notes": "P6 on Republic of Ireland (Q27), rank ontology#preferred, start 2025-01-23"
     }
   ],
   "officeholders": [
@@ -54,7 +54,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
@@ -90,7 +90,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,

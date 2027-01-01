@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "jurisdictionCode": "MF",
+  "generatedAt": "2027-01-01T14:54:05Z",
+  "sources": [
+    {
+      "id": "mf-wikidata-q111397019",
+      "name": "Wikidata: Louis Mussington",
+      "url": "https://www.wikidata.org/wiki/Q111397019",
+      "sourceType": "wikidata",
+      "publisher": "Wikidata",
+      "language": "en",
+      "license": "CC0-1.0",
+      "retrievedAt": "2027-01-01T14:54:05Z",
+      "archivedUrl": null,
+      "notes": "P6 on Saint-Martin (Q126125), rank ontology#preferred, start 2022-04-03"
+    }
+  ],
+  "officeholders": [
+    {
+      "id": "mf-head-of-government-1",
+      "jurisdictionCode": "MF",
+      "subdivisionCode": null,
+      "administrativeArea": null,
+      "office": {
+        "id": null,
+        "title": "Head of Government",
+        "localTitle": null,
+        "level": "national",
+        "selectionMethod": "unknown",
+        "termStart": "2022-04-03",
+        "termEnd": null
+      },
+      "person": {
+        "name": "Louis Mussington",
+        "localName": null,
+        "languageCodes": []
+      },
+      "contacts": [],
+      "sourceIds": [
+        "mf-wikidata-q111397019"
+      ],
+      "verification": {
+        "status": "unverified",
+        "checkedAt": "2027-01-01T14:54:05Z",
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "method": null,
+        "evidenceSourceIds": [
+          "mf-wikidata-q111397019"
+        ],
+        "reviewBy": null,
+        "notes": "From Wikidata. Needs an official government or parliament page and a second-person check before it can be verified."
+      }
+    }
+  ]
+}

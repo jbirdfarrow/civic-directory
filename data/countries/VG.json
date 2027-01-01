@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "VG",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2027-01-01T14:54:05Z",
   "sources": [
     {
-      "id": "vg-wikidata-q28709152",
-      "name": "Wikidata: Andrew Fahie",
-      "url": "https://www.wikidata.org/wiki/Q28709152",
+      "id": "vg-wikidata-q109887658",
+      "name": "Wikidata: Natalio D. Wheatley",
+      "url": "https://www.wikidata.org/wiki/Q109887658",
       "sourceType": "wikidata",
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
-      "notes": "P6 on British Virgin Islands (Q25305), rank ontology#preferred, start 2019-02-26"
+      "notes": "P6 on British Virgin Islands (Q25305), rank ontology#preferred, start 2022-05-05"
     }
   ],
   "officeholders": [
@@ -28,26 +28,26 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": "2019-02-26",
+        "termStart": "2022-05-05",
         "termEnd": null
       },
       "person": {
-        "name": "Andrew Fahie",
+        "name": "Natalio D. Wheatley",
         "localName": null,
         "languageCodes": []
       },
       "contacts": [],
       "sourceIds": [
-        "vg-wikidata-q28709152"
+        "vg-wikidata-q109887658"
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
         "evidenceSourceIds": [
-          "vg-wikidata-q28709152"
+          "vg-wikidata-q109887658"
         ],
         "reviewBy": null,
         "notes": "From Wikidata. Needs an official government or parliament page and a second-person check before it can be verified."

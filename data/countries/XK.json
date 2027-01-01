@@ -1,19 +1,19 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "XK",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2027-01-01T14:54:05Z",
   "sources": [
     {
-      "id": "xk-wikidata-q13036897",
-      "name": "Wikidata: Albulena Haxhiu",
-      "url": "https://www.wikidata.org/wiki/Q13036897",
+      "id": "xk-wikidata-q124608726",
+      "name": "Wikidata: Justina Shiroka Pula",
+      "url": "https://www.wikidata.org/wiki/Q124608726",
       "sourceType": "wikidata",
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
-      "notes": "P35 on Kosovo (Q1246), rank ontology#preferred, start 2026-04-04"
+      "notes": "P35 on Kosovo (Q1246), rank ontology#preferred, start 2026-10-07"
     },
     {
       "id": "xk-wikidata-q441633",
@@ -23,7 +23,7 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
       "notes": "P6 on Kosovo (Q1246), rank ontology#preferred, start 2021-03-22"
     }
@@ -40,26 +40,26 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": "2026-04-04",
+        "termStart": "2026-10-07",
         "termEnd": null
       },
       "person": {
-        "name": "Albulena Haxhiu",
+        "name": "Justina Shiroka Pula",
         "localName": null,
         "languageCodes": []
       },
       "contacts": [],
       "sourceIds": [
-        "xk-wikidata-q13036897"
+        "xk-wikidata-q124608726"
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
         "evidenceSourceIds": [
-          "xk-wikidata-q13036897"
+          "xk-wikidata-q124608726"
         ],
         "reviewBy": null,
         "notes": "From Wikidata. Needs an official government or parliament page and a second-person check before it can be verified."
@@ -90,7 +90,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "jurisdictionCode": "FO",
-  "generatedAt": "2026-10-20T19:54:39Z",
+  "generatedAt": "2027-01-01T14:54:05Z",
   "sources": [
     {
       "id": "fo-wikidata-q1004037",
@@ -11,21 +11,21 @@
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
       "notes": "P35 on Faroe Islands (Q4628), rank ontology#preferred, start 2024-01-14"
     },
     {
-      "id": "fo-wikidata-q556712",
-      "name": "Wikidata: Aksel V. Johannesen",
-      "url": "https://www.wikidata.org/wiki/Q556712",
+      "id": "fo-wikidata-q69304565",
+      "name": "Wikidata: Beinir Johannesen",
+      "url": "https://www.wikidata.org/wiki/Q69304565",
       "sourceType": "wikidata",
       "publisher": "Wikidata",
       "language": "en",
       "license": "CC0-1.0",
-      "retrievedAt": "2026-10-20T19:54:39Z",
+      "retrievedAt": "2027-01-01T14:54:05Z",
       "archivedUrl": null,
-      "notes": "P6 on Faroe Islands (Q4628), rank ontology#preferred, start 2015-09-15"
+      "notes": "P6 on Faroe Islands (Q4628), rank ontology#preferred, start 2026-04-13"
     }
   ],
   "officeholders": [
@@ -54,7 +54,7 @@
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
@@ -76,26 +76,26 @@
         "localTitle": null,
         "level": "national",
         "selectionMethod": "unknown",
-        "termStart": "2015-09-15",
+        "termStart": "2026-04-13",
         "termEnd": null
       },
       "person": {
-        "name": "Aksel V. Johannesen",
+        "name": "Beinir Johannesen",
         "localName": null,
         "languageCodes": []
       },
       "contacts": [],
       "sourceIds": [
-        "fo-wikidata-q556712"
+        "fo-wikidata-q69304565"
       ],
       "verification": {
         "status": "unverified",
-        "checkedAt": "2026-10-20T19:54:39Z",
+        "checkedAt": "2027-01-01T14:54:05Z",
         "verifiedAt": null,
         "verifiedBy": null,
         "method": null,
         "evidenceSourceIds": [
-          "fo-wikidata-q556712"
+          "fo-wikidata-q69304565"
         ],
         "reviewBy": null,
         "notes": "From Wikidata. Needs an official government or parliament page and a second-person check before it can be verified."
